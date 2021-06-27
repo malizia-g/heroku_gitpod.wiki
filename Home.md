@@ -29,7 +29,7 @@ Analizziamo il contenuto del repository, sono presenti alcuni file che vanno cap
 ## Rispondi alle seguenti domande - configurazione di gitpod
 1. A cosa serve il file .gitpod.yml ?
 2. A cosa serve il file .gitpod.Dockerfile ? 
-> Descrivi cosa fanno il comando FROM e i comandi RUN
+   - Descrivi cosa fanno il comando FROM e i comandi RUN
 
 ## ESERCIZIO
 Crea un workspace clonando il repository su gitpod.
