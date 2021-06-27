@@ -22,11 +22,11 @@ Analizziamo il contenuto del repository, sono presenti alcuni file che vanno cap
 * [https://github.com/malizia-g/heroku_gitpod/blob/master/package.json](package.json)
 
 
-## Per maggiori dettagli sull’uso di Heroku
+### Per maggiori dettagli sull’uso di Heroku
 > * [https://devcenter.heroku.com/articles/preparing-a-codebase-for-heroku-deployment](https://devcenter.heroku.com/articles/preparing-a-codebase-for-heroku-deployment)
 > * [https://devcenter.heroku.com/articles/git#creating-a-heroku-remote](https://devcenter.heroku.com/articles/git#creating-a-heroku-remote)
 
-## Rispondi alle seguenti domande - configurazione di gitpod
+## Rispondi alle seguenti domande sulla configurazione di gitpod
 1. A cosa serve il file .gitpod.yml ?
 2. A cosa serve il file .gitpod.Dockerfile ? 
    - Descrivi cosa fanno il comando FROM e i comandi RUN
@@ -35,5 +35,11 @@ Analizziamo il contenuto del repository, sono presenti alcuni file che vanno cap
 Crea un workspace clonando il repository su gitpod.
 Segui le istruzioni per fare il deploy su Heroku [https://devcenter.heroku.com/articles/git#creating-a-heroku-remote](creating-a-heroku-remote)
 Verifica che la tua applicazione sia online
+
+## Rispondi alle seguenti domande sulla configurazione di Heroku
+1. A cosa serve il file Procfile?
+2. Qual è il comando della cli di Heroku per creare un nuovo repository su Heroku git?
+3. Qual è il comando per fare il deploy su Heroku?
+4. Cos'è Heroku?
 
 
