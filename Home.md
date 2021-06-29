@@ -11,7 +11,7 @@ All Heroku services are hosted on Amazon's EC2 cloud-computing platform.[18]
 
 # Heroku su gitpod
 
-Creando una nuova istanza di Gitpod con questo indirizzo ([https://github.com/malizia-g/heroku_gitpod ](https://github.com/malizia-g/heroku_gitpod )) si crea un ambiente che permette il deploy su Heroku.
+Creando una nuova istanza di Gitpod a partire da questo repository ([https://github.com/malizia-g/heroku_gitpod ](https://github.com/malizia-g/heroku_gitpod )) si crea un ambiente che permette il deploy su Heroku.
 
 Analizziamo il contenuto del repository, sono presenti alcuni file che vanno capiti bene
 
@@ -36,7 +36,7 @@ Crea un workspace clonando il repository su gitpod.
 Segui le istruzioni per fare il deploy su Heroku [https://devcenter.heroku.com/articles/git#creating-a-heroku-remote](creating-a-heroku-remote)
 Verifica che la tua applicazione sia online
 
-## Rispondi alle seguenti domande sulla configurazione di Heroku
+## Rispondi alle seguenti domande sulla configurazione di Heroku (puoi leggere la documentazione linkata sopra)
 1. A cosa serve il file Procfile?
 2. Qual è il comando della cli di Heroku per creare un nuovo repository su Heroku git?
 3. Qual è il comando per fare il deploy su Heroku?
